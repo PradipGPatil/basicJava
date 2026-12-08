@@ -5,6 +5,9 @@ import java.util.Random;
 public class EnumTest {
 	
 	public static void main(String[] args) {
+		// we can not create the instance of enum. since java create instance for each properties
+		//coneceptally enum has private instance like 
+		// 
 		DaysOfWeek weekday=DaysOfWeek.TUE;
 		System.out.println(weekday);
 		
@@ -12,8 +15,9 @@ public class EnumTest {
 		
 		for (int i=0;i<10;i++) {
 			weekday=getRandomDay();
+			switchDayOfWeek(weekday);
 		}
-		switchDayOfWeek(weekday);
+		
 		
 		for(Topping topping: Topping.values()) {
 			System.out.println(topping.name()+ " : "+ topping.getPrice());

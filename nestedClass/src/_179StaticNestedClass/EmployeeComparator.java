@@ -6,7 +6,7 @@ public class EmployeeComparator <T extends Employee> implements Comparator<Emplo
 
 	@Override
 	public int compare(Employee o1, Employee o2) {
-		// TODO Auto-generated method stub
+		// outside comparator has disadventage like it can not access private properties of the class
 		return o1.getName().compareTo(o2.getName());
 	}
 

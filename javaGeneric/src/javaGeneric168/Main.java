@@ -43,6 +43,8 @@ public class Main {
 	    phillies3.addTeamMember(marsh3);
 	    phillies3.listTeamMember();
 	    
+	    
+	    // now with Team generic class
 	    Team<FootBallPlayer> afc3=new Team<>("Adelaide Crows 3");
 	    var tex3=new FootBallPlayer("Tex Walker 3", "Center half forward 3");
 	    afc3.addTeamMember(tex3);
@@ -51,6 +53,17 @@ public class Main {
 //	    var guthrie3=new BaseBallPlayer("D Guthrie 3", "Center Fielder 3");
 //	    afc3.addTeamMember(guthrie3);
 //	    afc3.listTeamMember();
+	    
+	    
+		Team<String> adalide=new Team<>("Addide storm");
+		adalide.addTeamMember("N robet");
+		adalide.listTeamMember();
+	
+		var canberra=new Team<String>("Canberra Heat");
+		canberra.addTeamMember("B Black");
+		canberra.listTeamMember();
+
+	scoreResult(canberra, 0, adalide, 1);
 	}
 	
 	public static void scoreResult(BaseBallTeam team1, int t1_score,

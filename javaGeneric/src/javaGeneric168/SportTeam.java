@@ -5,7 +5,7 @@ import java.util.List;
 
 public class SportTeam {
 	
-	// handle only baseBallTeam
+	// handle player interface. and playler interface is implemented by baseballplayer & footballplayer
 	private String teamName;
 	private List<Player> teamMemberName= new ArrayList<>();
 	private int totalWins=0;

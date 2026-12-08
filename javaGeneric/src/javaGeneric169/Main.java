@@ -33,14 +33,14 @@ public class Main {
 		System.out.println("=========");
 		
 		// below method will work since we used Tea except type <T> only
-//	Team<String> adalide=new Team<>("Addide storm");
-//	adalide.addTeamMember("N robet");
-//	adalide.listTeamMember();
+//		Team<String> adalide=new Team<>("Addide storm");
+//		adalide.addTeamMember("N robet");
+//		adalide.listTeamMember();
 //	
-//	var canberra=new Team<String>("Canberra Heat");
-//	canberra.addTeamMember("B Black");
-//	canberra.listTeamMember();
-//	
+//		var canberra=new Team<String>("Canberra Heat");
+//		canberra.addTeamMember("B Black");
+//		canberra.listTeamMember();
+//
 //	scoreResult(canberra, 0, adalide, 1);
 	    
 	    

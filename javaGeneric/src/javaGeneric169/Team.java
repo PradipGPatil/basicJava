@@ -15,7 +15,7 @@ record Affiliation(String name,String type, String countyCode) {
 
 public class Team<T extends Player,S> {
 	
-	// handle only baseBallTeam
+	// handle parameter which is subclass of player or player itself. called upper bound
 	private String teamName;
 	private List<T> teamMemberName= new ArrayList<>();
 	private int totalWins=0;

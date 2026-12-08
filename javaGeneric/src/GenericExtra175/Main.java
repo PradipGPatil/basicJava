@@ -9,15 +9,16 @@ public class Main {
 		int studentCount=10;
 		List<Student> students=new ArrayList<Student>();
 		for(int i=0;i<studentCount;i++) {
-			students.add(new Student());			}
+			students.add(new Student());			
+			}
 		students.add(new LPAStudent());
-	//	printList(students);
+//		printList(students);
 		
 		List<LPAStudent> lpastudents=new ArrayList<LPAStudent>();
 		for(int i=0;i<studentCount;i++) {
 			lpastudents.add(new LPAStudent());	
 		}
-	//	printList(lpastudents);
+//		printList(lpastudents);
 		
 		printMoreList(students);
 		
@@ -28,13 +29,13 @@ public class Main {
 		testList(new ArrayList<Integer>(List.of(1,2,3)));
 	}
 	// Here is <T> is type parameter
-//	public static <T extends Student> void printList(List<T> students) {
-//		for (var student: students) {
-//			System.out.println(student.getYearStarted()+" : "+ student);
-//		}
-//		System.out.println();
-//	}
-//	
+	public static <T extends Student> void printList(List<T> students) {
+		for (var student: students) {
+			System.out.println(student.getYearStarted()+" : "+ student);
+		}
+		System.out.println();
+	}
+	
 // ? is wildcard 
 	public static  void printMoreList(List<? extends Student> students) {
 		for (var student: students) {

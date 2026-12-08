@@ -5,7 +5,7 @@ import java.util.List;
 
 public class Team<T> {
 	
-	// handle only baseBallTeam
+	// handle paramter of type T
 	private String teamName;
 	private List<T> teamMemberName= new ArrayList<>();
 	private int totalWins=0;

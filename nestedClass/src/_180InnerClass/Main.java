@@ -3,6 +3,8 @@ package _180InnerClass;
 import java.util.ArrayList;
 import java.util.List;
 
+import _180InnerClass.StoreEmployee.StoreComparator;
+
 public class Main {
 
 	public static void main(String[] args) {
@@ -24,6 +26,27 @@ public class Main {
 		for(Employee e:emplyees) {
 			System.out.println(e);
 		}
+		
+		System.out.println("=== store member ====");
+	
+		List<StoreEmployee> storeEmployees=new ArrayList<>(
+				List.of(
+				 new StoreEmployee(10015, "Meg", 2019, "Target"),
+				 new StoreEmployee(10515, "Joe", 2021, "Walmart"),
+				 new StoreEmployee(10105, "Tom", 2022, "Macys"),
+				 new StoreEmployee(10215, "Marty", 2018, "Walmart"),
+				 new StoreEmployee(10322, "Bud", 2016, "Target")
+						)
+				);
+		
+		var genericEmployee=new StoreEmployee();
+		var compartor= genericEmployee.new StoreComparator<>();
+		storeEmployees.sort(compartor);
+		
+		for (StoreEmployee e: storeEmployees) {
+			System.out.println(e);
+		}
+		
 		
 	}
 }

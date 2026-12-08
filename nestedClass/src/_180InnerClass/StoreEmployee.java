@@ -30,7 +30,7 @@ public class StoreEmployee extends Employee {
 			if(result==0) {
 				return new Employee.EmployeeComparator<>(
 						"yearstarted"
-						).compare(o1, o2);
+						).compare(o1, o2); //here we need to call compare method because creating object does not call compare method so we need to expcitally call compare method
 			}
 			return result;
 		}
